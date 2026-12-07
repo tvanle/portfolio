@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lê Văn Trọng — Playable Ads & Game Developer</title>
+  <meta name="description" content="Portfolio of Lê Văn Trọng — playable ads and HTML5 game developer (Cocos Creator, TypeScript, Three.js)." />
+  <meta name="theme-color" content="#07070a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='30,20 85,50 30,80' fill='%23c6ff3d'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Unbounded:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Loader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__label mono">LOADING LEVEL</span>
+      <span class="loader__count">000</span>
+      <div class="loader__bar"><span></span></div>
+      <span class="loader__hint mono">Tip: move your mouse through the particles</span>
+    </div>
+  </div>
+
+  <canvas id="webgl"></canvas>
+  <div class="vignette"></div>
+  <div class="grain"></div>
+
+  <!-- Cursor -->
+  <div class="cursor" aria-hidden="true">
+    <div class="cursor__ring"><span class="cursor__label"></span></div>
+    <div class="cursor__dot"></div>
+  </div>
+
+  <header class="nav">
+    <a href="#top" class="nav__logo magnetic" data-cursor="Home"><span class="nav__play"></span><span data-short></span></a>
+    <nav class="nav__links">
+      <a href="#about" class="scramble">About</a>
+      <a href="#work" class="scramble">Work</a>
+      <a href="#process" class="scramble">Process</a>
+      <a href="#skills" class="scramble">Skills</a>
+      <a href="#contact" class="scramble">Contact</a>
+    </nav>
+    <div class="nav__status mono"><span class="pulse"></span>Available for work</div>
+  </header>
+
+  <div class="scroll-progress"><span></span></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top" data-morph="0">
+      <p class="hero__eyebrow mono reveal-up"><span>●</span> <span data-role></span></p>
+      <h1 class="hero__title">
+        <span class="line"><span class="split" data-name="0"></span></span>
+        <span class="line line--outline"><span class="split" data-name="1"></span></span>
+      </h1>
+      <div class="hero__bottom">
+        <p class="hero__tagline reveal-up" data-tagline></p>
+        <a href="#work" class="btn btn--primary magnetic reveal-up" data-cursor="Play">
+          <span class="btn__icon">▶</span><span>Press Start</span>
+        </a>
+      </div>
+      <div class="hero__scroll mono reveal-up"><span class="hero__mouse"><i></i></span>Scroll to explore</div>
+      <div class="hero__coords mono reveal-up"><span>X <b data-cx>0.00</b></span><span>Y <b data-cy>0.00</b></span></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-label="Tech stack">
+      <div class="marquee__track"><div class="marquee__row" data-marquee></div><div class="marquee__row" data-marquee aria-hidden="true"></div></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about" data-morph="1">
+      <div class="section__head">
+        <span class="section__index mono">01</span>
+        <h2 class="section__title">About</h2>
+      </div>
+      <p class="about__text scrub-words">
+        I build <em>playable ads</em> — tiny, instantly fun games that live inside an ad and have only a few seconds to win a player over.
+        My craft sits between <em>game feel</em> and <em>engineering discipline</em>: buttery 60fps on cheap phones, every byte under budget,
+        and that one satisfying moment that makes people tap <em>Install</em>.
+      </p>
+      <div class="stats" data-stats></div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work" id="work" data-morph="2">
+      <div class="work__pin">
+        <div class="section__head work__head">
+          <span class="section__index mono">02</span>
+          <h2 class="section__title">Selected <span class="outline">Work</span></h2>
+          <div class="work__progress"><span></span></div>
+        </div>
+        <div class="work__track" data-projects></div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process section" id="process" data-morph="3">
+      <div class="section__head">
+        <span class="section__index mono">03</span>
+        <h2 class="section__title">The <span class="outline">Loop</span></h2>
+      </div>
+      <div class="process__list">
+        <svg class="process__line" preserveAspectRatio="none" viewBox="0 0 4 100"><line x1="2" y1="0" x2="2" y2="100" /></svg>
+        <div data-process></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills section" id="skills" data-morph="3">
+      <div class="section__head">
+        <span class="section__index mono">04</span>
+        <h2 class="section__title">Skill <span class="outline">Tree</span></h2>
+      </div>
+      <div class="skills__grid" data-skills></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" data-morph="4">
+      <p class="mono contact__eyebrow">05 — Ready player two?</p>
+      <h2 class="contact__title"><span class="line"><span class="split-contact">Let’s build</span></span><span class="line"><span class="split-contact outline">something</span></span><span class="line"><span class="split-contact gradient">playable.</span></span></h2>
+      <a class="contact__cta magnetic" data-cursor="Say hi" data-email-link>
+        <span class="contact__cta-inner"><span>Say hi</span><span class="contact__arrow">↗</span></span>
+      </a>
+      <div class="contact__socials" data-socials></div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span data-year></span> <span data-fullname></span></span>
+    <span data-location></span>
+    <span>Local time <b data-clock>--:--</b></span>
+    <a href="#top" class="scramble">Back to top ↑</a>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
