@@ -21,14 +21,14 @@ export const contacts = [
 ];
 
 export const marquee = [
-  'Voodoo', 'Rollic', 'Funtap', 'Lihuhu', 'MobGame',
+  'Voodoo', 'Rollic', 'Funtap', 'Lihuhu', 'MobGame', 'Jacat', 'VTC', 'MagicLab',
   'Cocos Creator', 'Three.js', 'Playable Ads', 'TypeScript', 'WebGL',
 ];
 
 export const stats = [
   { value: 31, suffix: '', label: 'Playable ad repos contributed' },
   { value: 2200, suffix: '+', label: 'Commits on playables' },
-  { value: 5, suffix: '', label: 'Global publishers' },
+  { value: 8, suffix: '', label: 'Publishers & partners' },
   { value: 20, suffix: '+', label: 'Ad networks per build' },
 ];
 
@@ -42,6 +42,8 @@ export const partners = [
       { title: 'Dice Lords', genre: 'Dice · Roguelite', desc: 'Throw dice into the tray to stack up damage and smash the skeleton boss before your hearts run out.', play: 'play/dice-lords/', thumb: 'thumbs/dice-lords.jpg' },
       { title: 'Sand Jam', genre: 'Colour Puzzle', desc: 'Tap colour cubes to pour sand into a pixel-art portrait — fill every number to reveal the picture.', play: 'play/sand-jam/', thumb: 'thumbs/sand-jam.jpg' },
       { title: 'Siege Arena', genre: 'Base-building · PvP', desc: 'Drag buildings onto your base grid, then battle a rival trainer over three rounds.', play: 'play/siege-arena/', thumb: 'thumbs/siege-arena.jpg' },
+      { title: 'The Almanac', genre: 'Logic Puzzle', desc: 'Draw blocks across a numbered grid — each number tells you how big its block must be.', play: 'play/the-almanac/', thumb: 'thumbs/the-almanac.jpg' },
+      { title: 'Hole.io', genre: 'Hyper-casual · 3D', desc: 'Roll a wrecking ball through the city and flatten everything in your path.', play: 'play/hole-io/', thumb: 'thumbs/hole-io.jpg' },
     ],
   },
   {
@@ -53,6 +55,8 @@ export const partners = [
       { title: 'Ring Fever!', genre: 'Puzzle · three.js', desc: 'Rotate rings and pull pencils to free them before time runs out. Built on the web engine.', play: 'play/ring-fever/', thumb: 'thumbs/ring-fever.jpg' },
       { title: 'Hell Escape', genre: 'Runner · Crowd', desc: 'Lead a soldier crowd across a tilting bridge — steer, balance, survive.', play: 'play/hell-escape/', thumb: 'thumbs/hell-escape.jpg' },
       { title: 'Car Battle: Idle RPG', genre: 'Auto-battler', desc: 'Build your car from generated parts, equip or sell, and smash enemy waves.', play: 'play/car-battle/', thumb: 'thumbs/car-battle.jpg' },
+      { title: 'Color Block Jam', genre: 'Slide Puzzle · 3D', desc: 'Slide chunky brick blocks out through the matching coloured gates before the timer ends.', play: 'play/color-block-jam/', thumb: 'thumbs/color-block-jam.jpg' },
+      { title: 'Paws Out', genre: 'Puzzle', desc: 'Puzzle playable built for Rollic.' },
     ],
   },
   {
@@ -69,6 +73,8 @@ export const partners = [
     color: '#c6ff3d',
     games: [
       { title: 'Twist Rings', genre: 'Rotate Puzzle', desc: 'Twist interlocking rings to line up colours and clear the board.', play: 'play/twist-rings/', thumb: 'thumbs/twist-rings.jpg' },
+      { title: 'Arrow 3D', genre: 'Puzzle · 3D', desc: 'Orbit a voxel shape and slide snake-like arrows off it without getting blocked.', play: 'play/arrow-3d/', thumb: 'thumbs/arrow-3d.jpg' },
+      { title: 'Color Pipe', genre: 'Match Puzzle', desc: 'Drag to fill the pipes and route every colour to the right place.', play: 'play/color-pipe/', thumb: 'thumbs/color-pipe.jpg' },
     ],
   },
   {
@@ -79,15 +85,34 @@ export const partners = [
       { title: 'Fluffy Backpack', genre: 'Merge · Defense', desc: 'Merge fluffy weapons in your backpack, then fire them at incoming waves.' },
     ],
   },
+  {
+    name: 'Jacat',
+    blurb: 'Casual & troll-puzzle games with a twisted sense of humour.',
+    color: '#ff7a3d',
+    games: [
+      { title: 'Die Again', genre: 'Troll Platformer', desc: 'The level is lying to you. Pick a hero skin and try not to die (again).', play: 'play/die-again/', thumb: 'thumbs/die-again.jpg' },
+    ],
+  },
+  {
+    name: 'VTC',
+    blurb: 'Vietnamese digital entertainment & game publisher.',
+    color: '#3d8bff',
+    games: [
+      { title: 'Football Pro', genre: 'Sports', desc: 'Swipe a free kick past the keeper — Thailand, Indonesia and Malaysia variants on one core.', play: 'play/football-pro/', thumb: 'thumbs/football-pro.jpg' },
+    ],
+  },
+  {
+    name: 'MagicLab',
+    blurb: 'Puzzle studio crafting cozy sorting games.',
+    color: '#b47cff',
+    games: [
+      { title: 'Woodsort 3D', genre: 'Sort Puzzle', desc: 'Tap a stack to grab its top piece and sort every column into a matching set.', play: 'play/woodsort/', thumb: 'thumbs/woodsort.jpg' },
+    ],
+  },
 ];
 
 export const morePlayables = [
-  { title: 'Arrow 3D', genre: 'Puzzle · 3D', desc: 'Orbit a voxel shape and slide snake-like arrows off it.', play: 'play/arrow-3d/', thumb: 'thumbs/arrow-3d.jpg' },
-  { title: 'Color Pipe', genre: 'Match puzzle', desc: 'Connect and pour colours through the right pipes.', play: 'play/color-pipe/', thumb: 'thumbs/color-pipe.jpg' },
-  { title: 'Football Pro', genre: 'Sports', desc: 'Swipe a free kick past the keeper — three regional variants on one core.', play: 'play/football-pro/', thumb: 'thumbs/football-pro.jpg' },
-  { title: 'Die Again', genre: 'Troll platformer', desc: 'The level is lying to you. Pick a hero and try not to die (again).', play: 'play/die-again/', thumb: 'thumbs/die-again.jpg' },
   { title: 'Backpack Legends', genre: 'Inventory · RPG', desc: 'Pack multi-slot weapons into a 5×5 grid, then fight.', play: 'play/backpack-legends/', thumb: 'thumbs/backpack-legends.jpg' },
-  { title: 'Woodsort 3D', genre: 'Sort puzzle', desc: 'Tap a stack to grab its top piece and sort every column into a matching set.', play: 'play/woodsort/', thumb: 'thumbs/woodsort.jpg' },
 ];
 
 export const process = [

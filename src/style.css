@@ -209,9 +209,10 @@ main, .footer { position: relative; z-index: 2; }
 /* ---------- partners ---------- */
 .partners__lead { color: #b8b8c2; font-size: clamp(1.05rem, 1.6vw, 1.35rem); max-width: 40ch; margin-top: -2rem; margin-bottom: 3rem; }
 .partners__lead b { color: var(--fg); font-weight: 500; }
-.partner-wall { display: grid; grid-template-columns: repeat(5, 1fr); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; margin-bottom: clamp(5rem, 10vw, 9rem); background: rgba(10,10,14,0.5); backdrop-filter: blur(8px); }
+.partner-wall { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: 24px; overflow: hidden; margin-bottom: clamp(5rem, 10vw, 9rem); background: rgba(10,10,14,0.5); backdrop-filter: blur(8px); }
 .wall__item { position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 2.5rem; padding: 1.6rem; min-height: 170px; border-right: 1px solid var(--line); overflow: hidden; transition: color 0.4s; }
-.wall__item:last-child { border-right: 0; }
+.wall__item:nth-child(4n) { border-right: 0; }
+.wall__item:nth-child(-n+4) { border-bottom: 1px solid var(--line); }
 .wall__item::before { content: ''; position: absolute; inset: 0; background: var(--pc); transform: translateY(101%); transition: transform 0.6s cubic-bezier(.7,0,.2,1); }
 .wall__item:hover { color: #000; }
 .wall__item:hover::before { transform: translateY(0); }
@@ -364,7 +365,6 @@ a.contact__value:hover { background-size: 100% 2px; color: var(--lime); }
 
 /* ---------- responsive ---------- */
 @media (max-width: 1100px) {
-  .partner-wall { grid-template-columns: repeat(3, 1fr); }
   .skills__grid { grid-template-columns: repeat(2, 1fr); }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .hud__sfx { display: none; }
