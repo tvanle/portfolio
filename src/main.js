@@ -172,10 +172,11 @@ function initCursor() {
   const ring = $('.cursor__ring');
   const dot = $('.cursor__dot');
   const label = $('.cursor__label');
-  const rx = gsap.quickTo(ring, 'x', { duration: 0.45, ease: 'power3' });
-  const ry = gsap.quickTo(ring, 'y', { duration: 0.45, ease: 'power3' });
-  const dx = gsap.quickTo(dot, 'x', { duration: 0.08 });
-  const dy = gsap.quickTo(dot, 'y', { duration: 0.08 });
+  // follow the pointer 1:1 (no easing lag)
+  const rx = gsap.quickSetter(ring, 'x', 'px');
+  const ry = gsap.quickSetter(ring, 'y', 'px');
+  const dx = gsap.quickSetter(dot, 'x', 'px');
+  const dy = gsap.quickSetter(dot, 'y', 'px');
   const cx = $('[data-cx]');
   const cy = $('[data-cy]');
   window.addEventListener('pointermove', (e) => {
