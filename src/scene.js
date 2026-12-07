@@ -98,6 +98,8 @@ export function createScene(canvas, { reducedMotion = false } = {}) {
     uColorA: { value: new THREE.Color('#c6ff3d') },
     uColorB: { value: new THREE.Color('#7c5cff') },
     uColorC: { value: new THREE.Color('#3de0ff') },
+    uRainbow: { value: 0 },
+    uTimeF: { value: 0 },
   };
 
   const material = new THREE.ShaderMaterial({
@@ -166,6 +168,8 @@ export function createScene(canvas, { reducedMotion = false } = {}) {
       uniform vec3 uColorA;
       uniform vec3 uColorB;
       uniform vec3 uColorC;
+      uniform float uRainbow;
+      uniform float uTimeF;
       varying float vRand;
       varying float vForce;
       varying float vMid;
@@ -176,6 +180,8 @@ export function createScene(canvas, { reducedMotion = false } = {}) {
         float alpha = pow(1.0 - d * 2.0, 1.8);
         vec3 col = mix(uColorB, uColorA, smoothstep(0.35, 1.0, vRand));
         col = mix(col, uColorC, max(vForce, vMid * 0.6));
+        vec3 rb = 0.55 + 0.45 * cos(6.2831 * (vRand + uTimeF * 0.15 + vec3(0.0, 0.33, 0.67)));
+        col = mix(col, rb, uRainbow);
         gl_FragColor = vec4(col, alpha * (0.55 + vRand * 0.45));
       }
     `,
@@ -201,7 +207,7 @@ export function createScene(canvas, { reducedMotion = false } = {}) {
   scene.add(dust);
 
   // ---------- interaction ----------
-  const state = { morph: 0, offsetX: 0, scroll: 0 };
+  const state = { morph: 0, offsetX: 0, scroll: 0, rainbow: 0 };
   const mouseNdc = new THREE.Vector2(10, 10);
   const pointer = { x: 0, y: 0 };
   const raycaster = new THREE.Raycaster();
@@ -226,8 +232,11 @@ export function createScene(canvas, { reducedMotion = false } = {}) {
   const smoothMouse = new THREE.Vector3(99, 99, 0);
 
   renderer.setAnimationLoop((now) => {
+    if (state.paused) return;
     const t = now / 1000;
     uniforms.uTime.value = t;
+    uniforms.uTimeF.value = t;
+    uniforms.uRainbow.value += (state.rainbow - uniforms.uRainbow.value) * 0.05;
     uniforms.uMorph.value = state.morph;
 
     raycaster.setFromCamera(mouseNdc, camera);
@@ -248,5 +257,5 @@ export function createScene(canvas, { reducedMotion = false } = {}) {
     renderer.render(scene, camera);
   });
 
-  return { state };
+  return { state, setRainbow: (on) => (state.rainbow = on ? 1 : 0) };
 }

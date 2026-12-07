@@ -1,32 +1,33 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lê Văn Trọng — Playable Ads & Game Developer</title>
-  <meta name="description" content="Portfolio of Lê Văn Trọng — playable ads and HTML5 game developer (Cocos Creator, TypeScript, Three.js)." />
+  <title>Trong Le — Playable Ads Developer</title>
+  <meta name="description" content="Trong Le — playable ads developer. Playables for Voodoo, Rollic, Funtap, Lihuhu and more. Cocos Creator, TypeScript, Three.js." />
   <meta name="theme-color" content="#07070a" />
+  <meta property="og:title" content="Trong Le — Playable Ads Developer" />
+  <meta property="og:description" content="Play my playable ads for Voodoo, Rollic, Funtap and Lihuhu right in the browser." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='30,20 85,50 30,80' fill='%23c6ff3d'/></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Unbounded:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 </head>
 <body>
-  <!-- Loader -->
   <div class="loader" aria-hidden="true">
     <div class="loader__inner">
       <span class="loader__label mono">LOADING LEVEL</span>
       <span class="loader__count">000</span>
       <div class="loader__bar"><span></span></div>
-      <span class="loader__hint mono">Tip: move your mouse through the particles</span>
+      <span class="loader__hint mono">Tip: try the Konami code ↑↑↓↓←→←→BA</span>
     </div>
   </div>
 
   <canvas id="webgl"></canvas>
+  <canvas id="burst"></canvas>
   <div class="vignette"></div>
   <div class="grain"></div>
 
-  <!-- Cursor -->
   <div class="cursor" aria-hidden="true">
     <div class="cursor__ring"><span class="cursor__label"></span></div>
     <div class="cursor__dot"></div>
@@ -36,15 +37,19 @@
     <a href="#top" class="nav__logo magnetic" data-cursor="Home"><span class="nav__play"></span><span data-short></span></a>
     <nav class="nav__links">
       <a href="#about" class="scramble">About</a>
-      <a href="#work" class="scramble">Work</a>
+      <a href="#partners" class="scramble">Work</a>
       <a href="#process" class="scramble">Process</a>
       <a href="#skills" class="scramble">Skills</a>
       <a href="#contact" class="scramble">Contact</a>
     </nav>
-    <div class="nav__status mono"><span class="pulse"></span>Available for work</div>
+    <div class="nav__hud mono">
+      <button class="hud__sfx" data-sfx aria-pressed="false" title="Toggle sound">SFX <b>OFF</b></button>
+      <div class="hud__xp" title="Earn XP by exploring"><span>XP</span><b data-xp>0</b><i class="hud__bar"><i data-xpbar></i></i></div>
+    </div>
   </header>
 
   <div class="scroll-progress"><span></span></div>
+  <div class="toasts" aria-live="polite"></div>
 
   <main>
     <!-- HERO -->
@@ -56,7 +61,7 @@
       </h1>
       <div class="hero__bottom">
         <p class="hero__tagline reveal-up" data-tagline></p>
-        <a href="#work" class="btn btn--primary magnetic reveal-up" data-cursor="Play">
+        <a href="#partners" class="btn btn--primary magnetic reveal-up" data-cursor="Play">
           <span class="btn__icon">▶</span><span>Press Start</span>
         </a>
       </div>
@@ -64,34 +69,38 @@
       <div class="hero__coords mono reveal-up"><span>X <b data-cx>0.00</b></span><span>Y <b data-cy>0.00</b></span></div>
     </section>
 
-    <!-- MARQUEE -->
-    <section class="marquee" aria-label="Tech stack">
+    <!-- MARQUEE: publishers -->
+    <section class="marquee" aria-label="Publishers and tech">
       <div class="marquee__track"><div class="marquee__row" data-marquee></div><div class="marquee__row" data-marquee aria-hidden="true"></div></div>
     </section>
 
     <!-- ABOUT -->
-    <section class="about section" id="about" data-morph="1">
+    <section class="about section" id="about" data-morph="1" data-ach="about">
       <div class="section__head">
         <span class="section__index mono">01</span>
         <h2 class="section__title">About</h2>
       </div>
       <p class="about__text scrub-words">
         I build <em>playable ads</em> — tiny, instantly fun games that live inside an ad and have only a few seconds to win a player over.
-        My craft sits between <em>game feel</em> and <em>engineering discipline</em>: buttery 60fps on cheap phones, every byte under budget,
-        and that one satisfying moment that makes people tap <em>Install</em>.
+        I've shipped playables for publishers like <em>Voodoo</em>, <em>Rollic</em> and <em>Funtap</em>: buttery 60fps on cheap phones,
+        every byte under budget, and that one satisfying moment that makes people tap <em>Install</em>.
       </p>
       <div class="stats" data-stats></div>
     </section>
 
-    <!-- WORK -->
-    <section class="work" id="work" data-morph="2">
-      <div class="work__pin">
-        <div class="section__head work__head">
-          <span class="section__index mono">02</span>
-          <h2 class="section__title">Selected <span class="outline">Work</span></h2>
-          <div class="work__progress"><span></span></div>
-        </div>
-        <div class="work__track" data-projects></div>
+    <!-- PARTNERS -->
+    <section class="partners section" id="partners" data-morph="2" data-ach="partners">
+      <div class="section__head">
+        <span class="section__index mono">02</span>
+        <h2 class="section__title">Trusted <span class="outline">by</span></h2>
+      </div>
+      <p class="partners__lead">Real playables, shipped for real publishers. <b>Tap any phone to play it right here.</b></p>
+      <div class="partner-wall" data-partner-wall></div>
+      <div data-partners></div>
+
+      <div class="more">
+        <div class="more__head"><h3 class="more__title">More <span class="outline">playables</span></h3><span class="mono more__count" data-more-count></span></div>
+        <div class="more__grid" data-more></div>
       </div>
     </section>
 
@@ -108,7 +117,7 @@
     </section>
 
     <!-- SKILLS -->
-    <section class="skills section" id="skills" data-morph="3">
+    <section class="skills section" id="skills" data-morph="3" data-ach="skills">
       <div class="section__head">
         <span class="section__index mono">04</span>
         <h2 class="section__title">Skill <span class="outline">Tree</span></h2>
@@ -117,22 +126,44 @@
     </section>
 
     <!-- CONTACT -->
-    <section class="contact" id="contact" data-morph="4">
+    <section class="contact" id="contact" data-morph="4" data-ach="contact">
       <p class="mono contact__eyebrow">05 — Ready player two?</p>
       <h2 class="contact__title"><span class="line"><span class="split-contact">Let’s build</span></span><span class="line"><span class="split-contact outline">something</span></span><span class="line"><span class="split-contact gradient">playable.</span></span></h2>
+      <dl class="contact__list" data-contacts></dl>
       <a class="contact__cta magnetic" data-cursor="Say hi" data-email-link>
         <span class="contact__cta-inner"><span>Say hi</span><span class="contact__arrow">↗</span></span>
       </a>
-      <div class="contact__socials" data-socials></div>
     </section>
   </main>
 
   <footer class="footer mono">
-    <span>© <span data-year></span> <span data-fullname></span></span>
+    <span>© <span data-year></span> Trong Le</span>
     <span data-location></span>
     <span>Local time <b data-clock>--:--</b></span>
     <a href="#top" class="scramble">Back to top ↑</a>
   </footer>
+
+  <!-- Playable modal -->
+  <div class="player" aria-hidden="true" role="dialog" aria-label="Playable preview">
+    <div class="player__backdrop" data-close></div>
+    <div class="player__stage">
+      <div class="player__info">
+        <span class="mono player__partner" data-p-partner></span>
+        <h3 class="player__title" data-p-title></h3>
+        <p class="player__desc" data-p-desc></p>
+        <div class="player__actions">
+          <button class="btn btn--ghost" data-restart><span>↻ Restart</span></button>
+          <a class="btn btn--ghost" data-newtab target="_blank" rel="noopener"><span>Open full ↗</span></a>
+          <button class="btn btn--ghost" data-close><span>Close ✕</span></button>
+        </div>
+        <p class="mono player__hint">Esc to close · runs the real ad build</p>
+      </div>
+      <div class="phone">
+        <div class="phone__notch"></div>
+        <div class="phone__screen"><iframe title="Playable ad" allow="autoplay; fullscreen" data-frame></iframe><div class="phone__loading mono">Loading…</div></div>
+      </div>
+    </div>
+  </div>
 
   <script type="module" src="/src/main.js"></script>
 </body>

@@ -1,0 +1,1511 @@
+{
+ "schema": "ringfever-board/1",
+ "doc": "plans/261119-ringfever/LEVEL-MATCH.md (schema section)",
+ "units": "Unity level units in the level root local XY plane: +X = screen right, +Y = screen up; angles in degrees CCW from +X",
+ "boards": {
+  "P1": {
+   "board": "P1",
+   "levelPrefab": "Level14",
+   "LevelID": 14,
+   "cameraOrthoSize": 15.0,
+   "timerSec": 30,
+   "game": {
+    "timerSec": 120,
+    "difficulty": "easy (LevelData Level_ID 14)"
+   },
+   "creativeView": {
+    "frame": [
+     1080,
+     1920
+    ],
+    "pxPerUnit": 78.643,
+    "rotDeg": 0.025,
+    "levelOriginPx": [
+     539.4,
+     865.7
+    ],
+    "levelPointAtFrameCentre": [
+     0.008,
+     -1.199
+    ],
+    "equivalentOrthoSizeOn1080x1920": 12.207
+   },
+   "rings": [
+    {
+     "id": "R1",
+     "levelGo": "Ring_Red",
+     "levelPid": "-843736517008820572",
+     "colour": 10,
+     "colourName": "Red",
+     "centre": [
+      -3.398,
+      5.668
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 135.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 82.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      272.6,
+      420.6
+     ],
+     "fitResidualPx": 0.83
+    },
+    {
+     "id": "R2",
+     "levelGo": "Ring_DeepPurple",
+     "levelPid": "-6463977298968906076",
+     "colour": 4,
+     "colourName": "DeepPurple",
+     "centre": [
+      0.005,
+      5.773
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 270.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 217.5,
+     "iceCount": 0,
+     "carrot": true,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      540.0,
+      410.7
+     ],
+     "fitResidualPx": 1.12
+    },
+    {
+     "id": "R3",
+     "levelGo": "Ring_Orange",
+     "levelPid": "8639975472648222372",
+     "colour": 7,
+     "colourName": "Orange",
+     "centre": [
+      3.408,
+      5.668
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 45.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 352.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      807.2,
+      420.8
+     ],
+     "fitResidualPx": 0.94
+    },
+    {
+     "id": "R4",
+     "levelGo": "Ring_Green",
+     "levelPid": "-2794378990829373788",
+     "colour": 5,
+     "colourName": "Green",
+     "centre": [
+      -3.428,
+      2.263
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 95.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 42.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      269.5,
+      689.1
+     ],
+     "fitResidualPx": 1.24,
+     "game": {
+      "gapCentreDeg": 270.0,
+      "gapStartDeg": 217.5
+     }
+    },
+    {
+     "id": "R5",
+     "levelGo": "Ring_Yellow",
+     "levelPid": "-2588799355704772956",
+     "colour": 14,
+     "colourName": "Yellow",
+     "centre": [
+      -0.024,
+      2.189
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 0.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 307.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      536.6,
+      692.8
+     ],
+     "fitResidualPx": 1.11
+    },
+    {
+     "id": "R6",
+     "levelGo": "Ring_Blue",
+     "levelPid": "7881198804195800740",
+     "colour": 2,
+     "colourName": "Blue",
+     "centre": [
+      3.475,
+      2.264
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 0.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 307.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      813.1,
+      685.1
+     ],
+     "fitResidualPx": 2.52
+    },
+    {
+     "id": "R7",
+     "levelGo": "Ring_Turquoise",
+     "levelPid": "4957025834043963044",
+     "colour": 11,
+     "colourName": "Turquoise",
+     "centre": [
+      -0.359,
+      -1.2
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": true,
+     "gapCentreDeg": null,
+     "gapSizeDeg": null,
+     "gapStartDeg": null,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      511.2,
+      960.2
+     ],
+     "fitResidualPx": 0.1
+    },
+    {
+     "id": "R8",
+     "levelGo": "Ring_Purple",
+     "levelPid": "4241115418241529508",
+     "colour": 9,
+     "colourName": "Purple",
+     "centre": [
+      -3.373,
+      -4.534
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 174.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 121.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      274.7,
+      1223.3
+     ],
+     "fitResidualPx": 0.99,
+     "game": {
+      "gapCentreDeg": 270.0,
+      "gapStartDeg": 217.5
+     }
+    },
+    {
+     "id": "R9",
+     "levelGo": "Ring_Brown",
+     "levelPid": "-74212513801308508",
+     "colour": 3,
+     "colourName": "Brown",
+     "centre": [
+      0.029,
+      -4.678
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 270.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 217.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      541.4,
+      1234.3
+     ],
+     "fitResidualPx": 0.79
+    },
+    {
+     "id": "R10",
+     "levelGo": "Ring_Red",
+     "levelPid": "-5507664209447029084",
+     "colour": 10,
+     "colourName": "Red",
+     "centre": [
+      3.434,
+      -4.708
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 0.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 307.5,
+     "iceCount": 0,
+     "carrot": true,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      808.6,
+      1236.7
+     ],
+     "fitResidualPx": 1.29
+    },
+    {
+     "id": "R11",
+     "levelGo": "Ring_Yellow",
+     "levelPid": "-153827052380096860",
+     "colour": 14,
+     "colourName": "Yellow",
+     "centre": [
+      -3.401,
+      -8.152
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 178.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 125.5,
+     "iceCount": 0,
+     "carrot": true,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      272.8,
+      1507.2
+     ],
+     "fitResidualPx": 0.67,
+     "game": {
+      "gapCentreDeg": 270.0,
+      "gapStartDeg": 217.5
+     }
+    },
+    {
+     "id": "R12",
+     "levelGo": "Ring_Blue",
+     "levelPid": "4151668168043984548",
+     "colour": 2,
+     "colourName": "Blue",
+     "centre": [
+      0.004,
+      -8.178
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 299.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 246.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      539.4,
+      1506.5
+     ],
+     "fitResidualPx": 2.43
+    },
+    {
+     "id": "R13",
+     "levelGo": "Ring_Orange",
+     "levelPid": "7919412726188209828",
+     "colour": 7,
+     "colourName": "Orange",
+     "centre": [
+      3.409,
+      -8.208
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 240.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 187.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      807.9,
+      1512.3
+     ],
+     "fitResidualPx": 1.2
+    }
+   ],
+   "links": [
+    {
+     "id": "C1",
+     "owner": "R1",
+     "held": "R4",
+     "angleOnHeldDeg": 90.0,
+     "sleeveAngleOnOwnerDeg": 269.18,
+     "sleeveCentre": [
+      -3.428,
+      3.563
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 3.4
+    },
+    {
+     "id": "C2",
+     "owner": "R2",
+     "held": "R1",
+     "angleOnHeldDeg": 2.0,
+     "sleeveAngleOnOwnerDeg": 181.62,
+     "sleeveCentre": [
+      -2.099,
+      5.713
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.2
+    },
+    {
+     "id": "C3",
+     "owner": "R2",
+     "held": "R3",
+     "angleOnHeldDeg": 178.0,
+     "sleeveAngleOnOwnerDeg": 358.38,
+     "sleeveCentre": [
+      2.109,
+      5.713
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 3.0
+    },
+    {
+     "id": "C4",
+     "owner": "R3",
+     "held": "R6",
+     "angleOnHeldDeg": 91.0,
+     "sleeveAngleOnOwnerDeg": 271.21,
+     "sleeveCentre": [
+      3.452,
+      3.564
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.8
+    },
+    {
+     "id": "C5",
+     "owner": "R5",
+     "held": "R4",
+     "angleOnHeldDeg": 359.0,
+     "sleeveAngleOnOwnerDeg": 178.6,
+     "sleeveCentre": [
+      -2.128,
+      2.24
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.0
+    },
+    {
+     "id": "C6",
+     "owner": "R7",
+     "held": "R5",
+     "angleOnHeldDeg": 264.0,
+     "sleeveAngleOnOwnerDeg": 84.57,
+     "sleeveCentre": [
+      -0.16,
+      0.896
+     ],
+     "stemLength": 0.806,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.3
+    },
+    {
+     "id": "C7",
+     "owner": "R9",
+     "held": "R8",
+     "angleOnHeldDeg": 358.0,
+     "sleeveAngleOnOwnerDeg": 177.31,
+     "sleeveCentre": [
+      -2.074,
+      -4.579
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.4
+    },
+    {
+     "id": "C8",
+     "owner": "R10",
+     "held": "R9",
+     "angleOnHeldDeg": 0.0,
+     "sleeveAngleOnOwnerDeg": 179.18,
+     "sleeveCentre": [
+      1.329,
+      -4.678
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 3.1
+    },
+    {
+     "id": "C9",
+     "owner": "R12",
+     "held": "R11",
+     "angleOnHeldDeg": 0.0,
+     "sleeveAngleOnOwnerDeg": 179.29,
+     "sleeveCentre": [
+      -2.101,
+      -8.152
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.7
+    },
+    {
+     "id": "C10",
+     "owner": "R13",
+     "held": "R12",
+     "angleOnHeldDeg": 0.0,
+     "sleeveAngleOnOwnerDeg": 179.18,
+     "sleeveCentre": [
+      1.304,
+      -8.178
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.5
+    }
+   ],
+   "bars": [
+    {
+     "id": "P1",
+     "levelGo": "Bar_Turquoise",
+     "levelPid": "-659213913906940252",
+     "colour": 11,
+     "colourName": "Turquoise",
+     "ring": "R1",
+     "origin": [
+      -4.698,
+      6.968
+     ],
+     "axisDeg": 136.2,
+     "pullDirDeg": 136.2,
+     "shape": "straight",
+     "pathLocal": [
+      [
+       -1.66,
+       0.0
+      ],
+      [
+       1.62,
+       0.0
+      ]
+     ],
+     "path": [
+      [
+       -3.5,
+       5.819
+      ],
+      [
+       -5.867,
+       8.089
+      ]
+     ],
+     "halfLength": 1.2,
+     "thickness": 0.189,
+     "cornerRadius": 0.45,
+     "sleeveLength": 0.5,
+     "clampOwner": null,
+     "iceCount": 0,
+     "rodVisibleT": [
+      -2.89,
+      0.69
+     ]
+    },
+    {
+     "id": "P2",
+     "levelGo": "Bar_Pink",
+     "levelPid": "-5754057333929609564",
+     "colour": 8,
+     "colourName": "Pink",
+     "ring": "R3",
+     "origin": [
+      4.708,
+      6.918
+     ],
+     "axisDeg": 43.6,
+     "pullDirDeg": 43.6,
+     "shape": "straight",
+     "pathLocal": [
+      [
+       -1.64,
+       0.0
+      ],
+      [
+       1.64,
+       0.0
+      ]
+     ],
+     "path": [
+      [
+       3.52,
+       5.787
+      ],
+      [
+       5.896,
+       8.049
+      ]
+     ],
+     "halfLength": 1.2,
+     "thickness": 0.189,
+     "cornerRadius": 0.45,
+     "sleeveLength": 0.5,
+     "clampOwner": null,
+     "iceCount": 0,
+     "rodVisibleT": [
+      -2.82,
+      0.74
+     ]
+    },
+    {
+     "id": "P3",
+     "levelGo": "Bar_Green",
+     "levelPid": "9114685976637798052",
+     "colour": 5,
+     "colourName": "Green",
+     "ring": "R12",
+     "origin": [
+      0.664,
+      -9.919
+     ],
+     "axisDeg": -70.0,
+     "pullDirDeg": 290.0,
+     "shape": "straight",
+     "pathLocal": [
+      [
+       -1.66,
+       0.0
+      ],
+      [
+       1.62,
+       0.0
+      ]
+     ],
+     "path": [
+      [
+       0.096,
+       -8.359
+      ],
+      [
+       1.218,
+       -11.441
+      ]
+     ],
+     "halfLength": 1.2,
+     "thickness": 0.189,
+     "cornerRadius": 0.45,
+     "sleeveLength": 0.5,
+     "clampOwner": null,
+     "iceCount": 0,
+     "rodVisibleT": [
+      -2.64,
+      0.65
+     ]
+    },
+    {
+     "id": "P4",
+     "levelGo": "Bar_Brown",
+     "levelPid": "-8685463806517184860",
+     "colour": 3,
+     "colourName": "Brown",
+     "ring": "R13",
+     "origin": [
+      2.675,
+      -9.855
+     ],
+     "axisDeg": -110.0,
+     "pullDirDeg": 250.0,
+     "shape": "straight",
+     "pathLocal": [
+      [
+       -1.6,
+       0.0
+      ],
+      [
+       1.63,
+       0.0
+      ]
+     ],
+     "path": [
+      [
+       3.222,
+       -8.351
+      ],
+      [
+       2.118,
+       -11.387
+      ]
+     ],
+     "halfLength": 1.2,
+     "thickness": 0.189,
+     "cornerRadius": 0.45,
+     "sleeveLength": 0.5,
+     "clampOwner": null,
+     "iceCount": 0,
+     "rodVisibleT": [-2.51, 0.59]
+    }
+   ],
+   "orphanSleeves": [],
+   "carrots": [
+    {
+     "ring": "R2",
+     "pos": [
+      0.005,
+      5.773
+     ]
+    },
+    {
+     "ring": "R11",
+     "pos": [
+      -3.401,
+      -8.152
+     ]
+    },
+    {
+     "ring": "R10",
+     "pos": [
+      3.434,
+      -4.708
+     ]
+    }
+   ],
+   "removedFromGameLevel": [
+    {
+     "kind": "bar",
+     "levelGo": "Bar_Purple",
+     "colour": 9,
+     "clampOwner": "Ring_Pink"
+    },
+    {
+     "kind": "ring",
+     "levelGo": "Ring_Pink",
+     "colour": 8,
+     "centre": [
+      3.141,
+      -1.22
+     ],
+     "links": []
+    }
+   ]
+  },
+  "P2": {
+   "board": "P2",
+   "levelPrefab": "Level26",
+   "LevelID": 25,
+   "cameraOrthoSize": 17.5,
+   "timerSec": 37,
+   "game": {
+    "timerSec": 90,
+    "difficulty": "hard (LevelData Level_ID 25; prefab isHardLevel=0)"
+   },
+   "creativeView": {
+    "frame": [
+     1080,
+     1920
+    ],
+    "pxPerUnit": 88.863,
+    "rotDeg": -0.063,
+    "levelOriginPx": [
+     558.6,
+     686.7
+    ],
+    "levelPointAtFrameCentre": [
+     -0.209,
+     -3.075
+    ],
+    "equivalentOrthoSizeOn1080x1920": 10.803
+   },
+   "rings": [
+    {
+     "id": "blueTL",
+     "levelGo": "Ring_Blue",
+     "levelPid": "8100833975626522221",
+     "colour": 2,
+     "colourName": "Blue",
+     "centre": [
+      -3.187,
+      3.772
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 262.5,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 210.0,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      275.1,
+      348.6
+     ],
+     "fitResidualPx": 2.69,
+     "game": {
+      "gapCentreDeg": 133.0,
+      "gapStartDeg": 80.5
+     }
+    },
+    {
+     "id": "redTop",
+     "levelGo": "Ring_Red",
+     "levelPid": "-2955056978886304147",
+     "colour": 10,
+     "colourName": "Red",
+     "centre": [
+      0.175,
+      3.234
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 46.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 353.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      573.4,
+      398.9
+     ],
+     "fitResidualPx": 1.14
+    },
+    {
+     "id": "indigoTR",
+     "levelGo": "Ring_DeepPurple",
+     "levelPid": "4883462100397678189",
+     "colour": 4,
+     "colourName": "DeepPurple",
+     "centre": [
+      3.506,
+      3.939
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": true,
+     "gapCentreDeg": null,
+     "gapSizeDeg": null,
+     "gapStartDeg": null,
+     "iceCount": 0,
+     "carrot": true,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      869.8,
+      337.5
+     ],
+     "fitResidualPx": 0.86
+    },
+    {
+     "id": "orangeUL",
+     "levelGo": "Ring_Orange",
+     "levelPid": "-1493347092824301971",
+     "colour": 7,
+     "colourName": "Orange",
+     "centre": [
+      -3.99,
+      0.463
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 180.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 127.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      205.1,
+      645.8
+     ],
+     "fitResidualPx": 1.21
+    },
+    {
+     "id": "tealR",
+     "levelGo": "Ring_Turquoise",
+     "levelPid": "8940644934801841773",
+     "colour": 11,
+     "colourName": "Turquoise",
+     "centre": [
+      2.805,
+      0.607
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 140.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 87.5,
+     "iceCount": 0,
+     "carrot": true,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      808.4,
+      634.6
+     ],
+     "fitResidualPx": 1.64
+    },
+    {
+     "id": "greenL",
+     "levelGo": "Ring_Green",
+     "levelPid": "-472981987465077139",
+     "colour": 5,
+     "colourName": "Green",
+     "centre": [
+      -4.887,
+      -2.821
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 180.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 127.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      124.9,
+      937.8
+     ],
+     "fitResidualPx": 1.24
+    },
+    {
+     "id": "orangeMid",
+     "levelGo": "Ring_Purple",
+     "levelPid": "-199833307087675795",
+     "colour": 7,
+     "colourName": "Orange",
+     "centre": [
+      -1.344,
+      -3.404
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 296.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 243.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      438.8,
+      988.8
+     ],
+     "fitResidualPx": 0.27
+    },
+    {
+     "id": "pink",
+     "levelGo": "Ring_Pink",
+     "levelPid": "-2378964322569593235",
+     "colour": 8,
+     "colourName": "Pink",
+     "centre": [
+      1.987,
+      -2.698
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 0.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 307.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      733.9,
+      927.6
+     ],
+     "fitResidualPx": 1.37
+    },
+    {
+     "id": "purpleBL",
+     "levelGo": "Ring_Yellow",
+     "levelPid": "-1408945426917859731",
+     "colour": 9,
+     "colourName": "Purple",
+     "centre": [
+      -3.6,
+      -5.95
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 270.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 217.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": {
+      "levelGo": "Key_Yellow",
+      "colour": 14,
+      "colourName": "Yellow",
+      "localPos": [
+       0.226,
+       1.28
+      ],
+      "angleOnRingDeg": 79.99,
+      "length": 2.07
+     },
+     "lock": null,
+     "refPx": [
+      238.5,
+      1211.5
+     ],
+     "fitResidualPx": 3.61
+    },
+    {
+     "id": "brown",
+     "levelGo": "Ring_Brown",
+     "levelPid": "-3351745020433441171",
+     "colour": 3,
+     "colourName": "Brown",
+     "centre": [
+      -0.5,
+      -7.4
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 65.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 12.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      513.6,
+      1346.4
+     ],
+     "fitResidualPx": 2.16
+    },
+    {
+     "id": "purpleBR",
+     "levelGo": "Ring_Purple",
+     "levelPid": "1034402683509431917",
+     "colour": 9,
+     "colourName": "Purple",
+     "centre": [
+      3.2,
+      -7.3
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": false,
+     "gapCentreDeg": 326.0,
+     "gapSizeDeg": 105.0,
+     "gapStartDeg": 273.5,
+     "iceCount": 0,
+     "carrot": false,
+     "key": null,
+     "lock": {
+      "levelGo": "Lock_Yellow",
+      "colour": 14,
+      "colourName": "Yellow",
+      "localPos": [
+       -0.314,
+       -1.261
+      ],
+      "angleOnRingDeg": 256.02,
+      "height": 1.65
+     },
+     "refPx": [
+      842.3,
+      1335.5
+     ],
+     "fitResidualPx": 0.23
+    },
+    {
+     "id": "greenBot",
+     "levelGo": "Ring_Green",
+     "levelPid": "-8857024132655194515",
+     "colour": 5,
+     "colourName": "Green",
+     "centre": [
+      -2.25,
+      -10.35
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": true,
+     "gapCentreDeg": null,
+     "gapSizeDeg": null,
+     "gapStartDeg": null,
+     "iceCount": 0,
+     "carrot": true,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      358.4,
+      1606.9
+     ],
+     "fitResidualPx": 1.02
+    },
+    {
+     "id": "frozen",
+     "levelGo": "Ring_Brown",
+     "levelPid": "-7091272961097965971",
+     "colour": 3,
+     "colourName": "Brown",
+     "centre": [
+      -0.628,
+      -0.075
+     ],
+     "radius": 1.3,
+     "thickness": 0.197,
+     "closed": true,
+     "gapCentreDeg": null,
+     "gapSizeDeg": null,
+     "gapStartDeg": null,
+     "iceCount": 6,
+     "carrot": false,
+     "key": null,
+     "lock": null,
+     "refPx": [
+      502.4,
+      693.1
+     ],
+     "fitResidualPx": 0.43,
+     "game": {
+      "iceCount": 9
+     }
+    }
+   ],
+   "links": [
+    {
+     "id": "C2",
+     "owner": "redTop",
+     "held": "blueTL",
+     "angleOnHeldDeg": 351.0,
+     "sleeveAngleOnOwnerDeg": 170.85,
+     "sleeveCentre": [
+      -1.903,
+      3.569
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.9
+    },
+    {
+     "id": "C3",
+     "owner": "indigoTR",
+     "held": "redTop",
+     "angleOnHeldDeg": 12.0,
+     "sleeveAngleOnOwnerDeg": 191.92,
+     "sleeveCentre": [
+      1.447,
+      3.504
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.5
+    },
+    {
+     "id": "C4",
+     "owner": "indigoTR",
+     "held": "tealR",
+     "angleOnHeldDeg": 78.0,
+     "sleeveAngleOnOwnerDeg": 258.19,
+     "sleeveCentre": [
+      3.075,
+      1.879
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 3.6
+    },
+    {
+     "id": "C5",
+     "owner": "orangeUL",
+     "held": "blueTL",
+     "angleOnHeldDeg": 256.0,
+     "sleeveAngleOnOwnerDeg": 76.58,
+     "sleeveCentre": [
+      -3.501,
+      2.511
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 0.7
+    },
+    {
+     "id": "C6",
+     "owner": "tealR",
+     "held": "pink",
+     "angleOnHeldDeg": 76.0,
+     "sleeveAngleOnOwnerDeg": 256.16,
+     "sleeveCentre": [
+      2.301,
+      -1.437
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.6
+    },
+    {
+     "id": "C7",
+     "owner": "greenL",
+     "held": "orangeUL",
+     "angleOnHeldDeg": 255.0,
+     "sleeveAngleOnOwnerDeg": 74.55,
+     "sleeveCentre": [
+      -4.326,
+      -0.793
+     ],
+     "stemLength": 0.804,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 0.7
+    },
+    {
+     "id": "C8",
+     "owner": "pink",
+     "held": "orangeMid",
+     "angleOnHeldDeg": 12.0,
+     "sleeveAngleOnOwnerDeg": 191.95,
+     "sleeveCentre": [
+      -0.072,
+      -3.134
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.0
+    },
+    {
+     "id": "C9",
+     "owner": "pink",
+     "held": "purpleBR",
+     "angleOnHeldDeg": 101.0,
+     "sleeveAngleOnOwnerDeg": 286.18,
+     "sleeveCentre": [
+      2.952,
+      -6.024
+     ],
+     "stemLength": 2.163,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 20.0
+    },
+    {
+     "id": "C10",
+     "owner": "purpleBL",
+     "held": "greenL",
+     "angleOnHeldDeg": 292.0,
+     "sleeveAngleOnOwnerDeg": 112.58,
+     "sleeveCentre": [
+      -4.4,
+      -4.026
+     ],
+     "stemLength": 0.783,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.4
+    },
+    {
+     "id": "C11",
+     "owner": "purpleBL",
+     "held": "orangeMid",
+     "angleOnHeldDeg": 229.0,
+     "sleeveAngleOnOwnerDeg": 48.12,
+     "sleeveCentre": [
+      -2.197,
+      -4.385
+     ],
+     "stemLength": 0.802,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 2.4
+    },
+    {
+     "id": "C12",
+     "owner": "brown",
+     "held": "purpleBL",
+     "angleOnHeldDeg": 335.0,
+     "sleeveAngleOnOwnerDeg": 154.89,
+     "sleeveCentre": [
+      -2.422,
+      -6.499
+     ],
+     "stemLength": 0.822,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 0.7
+    },
+    {
+     "id": "C13",
+     "owner": "greenBot",
+     "held": "brown",
+     "angleOnHeldDeg": 239.0,
+     "sleeveAngleOnOwnerDeg": 59.52,
+     "sleeveCentre": [
+      -1.17,
+      -8.514
+     ],
+     "stemLength": 0.83,
+     "iceSleeve": false,
+     "refSleeveResidualPx": 0.8
+    },
+    {
+     "id": "C14",
+     "owner": "frozen",
+     "held": "redTop",
+     "angleOnHeldDeg": 256.0,
+     "sleeveAngleOnOwnerDeg": 76.58,
+     "sleeveCentre": [
+      -0.139,
+      1.973
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": true,
+     "refSleeveResidualPx": 7.9
+    },
+    {
+     "id": "C15",
+     "owner": "frozen",
+     "held": "orangeUL",
+     "angleOnHeldDeg": 351.0,
+     "sleeveAngleOnOwnerDeg": 170.85,
+     "sleeveCentre": [
+      -2.706,
+      0.26
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": true,
+     "refSleeveResidualPx": 8.2
+    },
+    {
+     "id": "C16",
+     "owner": "frozen",
+     "held": "orangeMid",
+     "angleOnHeldDeg": 78.0,
+     "sleeveAngleOnOwnerDeg": 257.78,
+     "sleeveCentre": [
+      -1.074,
+      -2.132
+     ],
+     "stemLength": 0.805,
+     "iceSleeve": true,
+     "refSleeveResidualPx": 8.1
+    }
+   ],
+   "bars": [
+    {
+     "id": "P2",
+     "levelGo": "Bar_Orange",
+     "levelPid": "7859236797090324077",
+     "colour": 7,
+     "colourName": "Orange",
+     "ring": "purpleBR",
+     "origin": [
+      5.75,
+      -8.75
+     ],
+     "axisDeg": -38.7,
+     "pullDirDeg": 321.3,
+     "shape": "L",
+     "pathLocal": [
+      [
+       -2.31,
+       0.0
+      ],
+      [
+       2.95,
+       0.0
+      ],
+      [
+       2.95,
+       -1.35
+      ]
+     ],
+     "path": [
+      [
+       3.947,
+       -7.306
+      ],
+      [
+       8.052,
+       -10.594
+      ],
+      [
+       7.208,
+       -11.648
+      ]
+     ],
+     "halfLength": 1.2,
+     "thickness": 0.189,
+     "cornerRadius": 0.3,
+     "sleeveLength": 0.5,
+     "clampOwner": null,
+     "iceCount": 0,
+     "rodVisibleT": [
+      -2.44,
+      null
+     ]
+    },
+    {
+     "id": "P1",
+     "levelGo": "Bar_Blue",
+     "levelPid": "5975147794260188781",
+     "colour": 2,
+     "colourName": "Blue",
+     "ring": "brown",
+     "origin": [
+      0.26,
+      -6.06
+     ],
+     "axisDeg": 60.0,
+     "pullDirDeg": 60.0,
+     "shape": "straight",
+     "pathLocal": [
+      [
+       -1.6,
+       0.0
+      ],
+      [
+       1.2,
+       0.0
+      ]
+     ],
+     "path": [
+      [
+       -0.54,
+       -7.446
+      ],
+      [
+       0.86,
+       -5.021
+      ]
+     ],
+     "halfLength": 1.2,
+     "thickness": 0.189,
+     "cornerRadius": 0.45,
+     "sleeveLength": 0.5,
+     "clampOwner": null,
+     "iceCount": 0,
+     "rodVisibleT": [
+      -2.51,
+      0.56
+     ]
+    }
+   ],
+   "orphanSleeves": [
+    {
+     "owner": "redTop",
+     "pos": [
+      -0.229,
+      5.3
+     ],
+     "axisDeg": 12.5,
+     "note": "owner clamp (BuildOwnerClamp) of the removed Bar_Yellow; visible in the creative as a sleeve that holds nothing; rigid with its owner"
+    }
+   ],
+   "carrots": [
+    {
+     "ring": "indigoTR",
+     "pos": [
+      3.44,
+      3.93
+     ]
+    },
+    {
+     "ring": "tealR",
+     "pos": [
+      2.805,
+      0.607
+     ]
+    },
+    {
+     "ring": "greenBot",
+     "pos": [
+      -2.28,
+      -10.37
+     ]
+    }
+   ],
+   "removedFromGameLevel": [
+    {
+     "kind": "bar",
+     "levelGo": "Bar_Pink",
+     "colour": 8,
+     "clampOwner": null
+    },
+    {
+     "kind": "bar",
+     "levelGo": "Bar_Yellow",
+     "colour": 14,
+     "clampOwner": "redTop"
+    },
+    {
+     "kind": "bar",
+     "levelGo": "Bar_Turquoise",
+     "colour": 11,
+     "clampOwner": null
+    }
+   ]
+  }
+ }
+}

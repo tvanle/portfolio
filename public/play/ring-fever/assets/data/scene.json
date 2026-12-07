@@ -1,0 +1,63 @@
+{
+  "name": "Main",
+  "path": "Main",
+  "active": true,
+  "position": [
+    0,
+    0,
+    0
+  ],
+  "rotation": [
+    0,
+    0,
+    0,
+    1
+  ],
+  "scale": [
+    1,
+    1,
+    1
+  ],
+  "components": [],
+  "children": [
+    {
+      "name": "Camera",
+      "path": "Main/Camera",
+      "active": true,
+      "position": [
+        0,
+        2,
+        6
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "components": [
+        {
+          "type": "Camera",
+          "enabled": true,
+          "props": {
+            "fov": 50,
+            "near": 0.1,
+            "far": 100
+          }
+        }
+      ],
+      "children": []
+    }
+  ],
+  "_origin": {
+    "kit": "theonekit-playablelabs",
+    "repository": "The1Studio/theonekit-playablelabs",
+    "module": "ref",
+    "protected": false
+  }
+}
