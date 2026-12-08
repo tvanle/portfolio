@@ -21,14 +21,14 @@ export const contacts = [
 ];
 
 export const marquee = [
-  'Voodoo', 'Rollic', 'Funtap', 'Lihuhu', 'MobGame', 'Jacat', 'VTC', 'MagicLab', 'Athena Studio', 'XGame Studio',
+  'Voodoo', 'Rollic', 'Funtap', 'Lihuhu', 'MobGame', 'Jacat', 'VTC', 'MagicLab', 'Ondi', 'Athena Studio', 'XGame Studio',
   'Cocos Creator', 'Three.js', 'Playable Ads', 'TypeScript', 'WebGL',
 ];
 
 export const stats = [
   { value: 31, suffix: '', label: 'Playable ad repos contributed' },
   { value: 2200, suffix: '+', label: 'Commits on playables' },
-  { value: 10, suffix: '', label: 'Publishers & partners' },
+  { value: 11, suffix: '', label: 'Publishers & partners' },
   { value: 20, suffix: '+', label: 'Ad networks per build' },
 ];
 
@@ -109,6 +109,14 @@ export const partners = [
     ],
   },
   {
+    name: 'Ondi',
+    blurb: 'Mobile studio making inventory-RPG and casual games.',
+    color: '#ffd23d',
+    games: [
+      { title: 'Backpack Legends', genre: 'Inventory · RPG', desc: 'Pack multi-slot weapons into a 5×5 grid, then fight.', play: 'play/backpack-legends/', thumb: 'thumbs/backpack-legends.jpg' },
+    ],
+  },
+  {
     name: 'Athena Studio',
     blurb: 'Casual & mid-core mobile game studio.',
     color: '#4fd18b',
@@ -126,9 +134,7 @@ export const partners = [
   },
 ];
 
-export const morePlayables = [
-  { title: 'Backpack Legends', genre: 'Inventory · RPG', desc: 'Pack multi-slot weapons into a 5×5 grid, then fight.', play: 'play/backpack-legends/', thumb: 'thumbs/backpack-legends.jpg' },
-];
+export const morePlayables = [];
 
 export const process = [
   { title: 'Reference', text: 'Break down the brief and the source game: core loop, hook moment, art style.' },

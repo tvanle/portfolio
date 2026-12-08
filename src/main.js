@@ -78,8 +78,9 @@ function render() {
     )
     .join('');
 
-  $('[data-more]').innerHTML = morePlayables.map((g) => gameCard(g, 'Studio project', false)).join('');
-  $('[data-more-count]').textContent = `${pad2(morePlayables.length)} titles`;
+  if (!morePlayables.length) $('.more')?.remove();
+  else $('[data-more]').innerHTML = morePlayables.map((g) => gameCard(g, 'Studio project', false)).join('');
+  if (morePlayables.length) $('[data-more-count]').textContent = `${pad2(morePlayables.length)} titles`;
 
   $('[data-process]').innerHTML = process
     .map((p, i) => `<div class="step"><div class="step__dot"><span>${i + 1}</span></div><div class="step__content"><span class="mono step__label">Stage ${pad2(i + 1)}</span><h3 class="step__title">${p.title}</h3><p class="step__text">${p.text}</p></div></div>`)
@@ -306,10 +307,13 @@ function initPlayer() {
     gsap.to('.phone', { y: 120, rotateY: 25, scale: 0.8, opacity: 0, duration: 0.45, ease: 'power3.in' });
     gsap.to('.player__backdrop', {
       opacity: 0, duration: 0.45, delay: 0.1,
-      onComplete: () => { root.classList.remove('is-open'); root.setAttribute('aria-hidden', 'true'); frame.src = 'about:blank'; lenis?.start(); scene.state.paused = false; },
+      onComplete: () => { root.classList.remove('is-open'); document.body.classList.remove('cursor-in-frame'); root.setAttribute('aria-hidden', 'true'); frame.src = 'about:blank'; lenis?.start(); scene.state.paused = false; },
     });
   };
   frame.addEventListener('load', () => gsap.to(loading, { opacity: 0, duration: 0.4 }));
+  // Inside the game the iframe shows its own cursor; hide ours there, show it everywhere else.
+  frame.addEventListener('mouseenter', () => document.body.classList.add('cursor-in-frame'));
+  frame.addEventListener('mouseleave', () => document.body.classList.remove('cursor-in-frame'));
   document.addEventListener('click', (e) => {
     const card = e.target.closest('[data-play]');
     if (card) return open(allGames[+card.dataset.play]);
@@ -377,7 +381,7 @@ function initScrollAnimations(sceneState) {
     gsap.from(name, { xPercent: -8, ease: 'none', scrollTrigger: { trigger: p, start: 'top bottom', end: 'bottom top', scrub: true } });
     gsap.from($$('.pcard', p), { y: 120, rotateX: -25, opacity: 0, stagger: 0.1, duration: 1.1, ease: 'power3.out', scrollTrigger: { trigger: $('.partner__games', p), start: 'top 85%' } });
   });
-  gsap.from('.more .pcard', { y: 80, opacity: 0, stagger: 0.06, duration: 0.9, ease: 'power3.out', scrollTrigger: { trigger: '.more__grid', start: 'top 85%' } });
+  if ($('.more__grid')) gsap.from('.more .pcard', { y: 80, opacity: 0, stagger: 0.06, duration: 0.9, ease: 'power3.out', scrollTrigger: { trigger: '.more__grid', start: 'top 85%' } });
 
   gsap.fromTo('.process__line line', { strokeDashoffset: 100 }, { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: '.process__list', start: 'top 70%', end: 'bottom 60%', scrub: true } });
   $$('.step').forEach((step) => {
