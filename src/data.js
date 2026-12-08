@@ -43,7 +43,6 @@ export const partners = [
       { title: 'Sand Jam', genre: 'Colour Puzzle', desc: 'Tap colour cubes to pour sand into a pixel-art portrait — fill every number to reveal the picture.', play: 'play/sand-jam/', thumb: 'thumbs/sand-jam.jpg' },
       { title: 'Siege Arena', genre: 'Base-building · PvP', desc: 'Drag buildings onto your base grid, then battle a rival trainer over three rounds.', play: 'play/siege-arena/', thumb: 'thumbs/siege-arena.jpg' },
       { title: 'The Almanac', genre: 'Logic Puzzle', desc: 'Draw blocks across a numbered grid — each number tells you how big its block must be.', play: 'play/the-almanac/', thumb: 'thumbs/the-almanac.jpg' },
-      { title: 'Hole.io', genre: 'Hyper-casual · 3D', desc: 'Roll a wrecking ball through the city and flatten everything in your path.', play: 'play/hole-io/', thumb: 'thumbs/hole-io.jpg' },
     ],
   },
   {
