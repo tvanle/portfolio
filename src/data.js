@@ -21,14 +21,14 @@ export const contacts = [
 ];
 
 export const marquee = [
-  'Voodoo', 'Rollic', 'Funtap', 'Lihuhu', 'MobGame', 'Jacat', 'VTC', 'MagicLab',
+  'Voodoo', 'Rollic', 'Funtap', 'Lihuhu', 'MobGame', 'Jacat', 'VTC', 'MagicLab', 'Athena Studio', 'XGame Studio',
   'Cocos Creator', 'Three.js', 'Playable Ads', 'TypeScript', 'WebGL',
 ];
 
 export const stats = [
   { value: 31, suffix: '', label: 'Playable ad repos contributed' },
   { value: 2200, suffix: '+', label: 'Commits on playables' },
-  { value: 8, suffix: '', label: 'Publishers & partners' },
+  { value: 10, suffix: '', label: 'Publishers & partners' },
   { value: 20, suffix: '+', label: 'Ad networks per build' },
 ];
 
@@ -56,7 +56,6 @@ export const partners = [
       { title: 'Hell Escape', genre: 'Runner · Crowd', desc: 'Lead a soldier crowd across a tilting bridge — steer, balance, survive.', play: 'play/hell-escape/', thumb: 'thumbs/hell-escape.jpg' },
       { title: 'Car Battle: Idle RPG', genre: 'Auto-battler', desc: 'Build your car from generated parts, equip or sell, and smash enemy waves.', play: 'play/car-battle/', thumb: 'thumbs/car-battle.jpg' },
       { title: 'Color Block Jam', genre: 'Slide Puzzle · 3D', desc: 'Slide chunky brick blocks out through the matching coloured gates before the timer ends.', play: 'play/color-block-jam/', thumb: 'thumbs/color-block-jam.jpg' },
-      { title: 'Paws Out', genre: 'Puzzle', desc: 'Puzzle playable built for Rollic.' },
     ],
   },
   {
@@ -75,6 +74,8 @@ export const partners = [
       { title: 'Twist Rings', genre: 'Rotate Puzzle', desc: 'Twist interlocking rings to line up colours and clear the board.', play: 'play/twist-rings/', thumb: 'thumbs/twist-rings.jpg' },
       { title: 'Arrow 3D', genre: 'Puzzle · 3D', desc: 'Orbit a voxel shape and slide snake-like arrows off it without getting blocked.', play: 'play/arrow-3d/', thumb: 'thumbs/arrow-3d.jpg' },
       { title: 'Color Pipe', genre: 'Match Puzzle', desc: 'Drag to fill the pipes and route every colour to the right place.', play: 'play/color-pipe/', thumb: 'thumbs/color-pipe.jpg' },
+      { title: 'Mahjong Triple 3D', genre: 'Tile Match · 3D', desc: 'Pick tiles off a 3D mahjong pyramid and match three of a kind before the tray fills up.', play: 'play/mahjong-triple-3d/', thumb: 'thumbs/mahjong-triple-3d.jpg' },
+      { title: 'Woodber', genre: 'Number Puzzle', desc: 'Find pairs that match or add up to ten and clear the wooden number board.', play: 'play/woodber/', thumb: 'thumbs/woodber.jpg' },
     ],
   },
   {
@@ -107,6 +108,22 @@ export const partners = [
     color: '#b47cff',
     games: [
       { title: 'Woodsort 3D', genre: 'Sort Puzzle', desc: 'Tap a stack to grab its top piece and sort every column into a matching set.', play: 'play/woodsort/', thumb: 'thumbs/woodsort.jpg' },
+    ],
+  },
+  {
+    name: 'Athena Studio',
+    blurb: 'Casual & mid-core mobile game studio.',
+    color: '#4fd18b',
+    games: [
+      { title: 'Rush Tank', genre: 'Build · Battle', desc: 'Drag weapons into your tank cabin, refresh for better gear, then roll into battle.', play: 'play/rush-tank/', thumb: 'thumbs/rush-tank.jpg' },
+    ],
+  },
+  {
+    name: 'XGame Studio',
+    blurb: 'Puzzle studio behind cozy yarn & sorting games.',
+    color: '#ff8fc8',
+    games: [
+      { title: 'Wool Puzzle 3D', genre: 'Yarn Sort · 3D', desc: 'Tap yarn balls off a knitted 3D figure and drop each into the box of the same colour.', play: 'play/wool-puzzle-3d/', thumb: 'thumbs/wool-puzzle-3d.jpg' },
     ],
   },
 ];
