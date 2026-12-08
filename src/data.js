@@ -54,7 +54,6 @@ export const partners = [
       { title: 'Ring Fever!', genre: 'Puzzle · three.js', desc: 'Rotate rings and pull pencils to free them before time runs out. Built on the web engine.', play: 'play/ring-fever/', thumb: 'thumbs/ring-fever.jpg' },
       { title: 'Hell Escape', genre: 'Runner · Crowd', desc: 'Lead a soldier crowd across a tilting bridge — steer, balance, survive.', play: 'play/hell-escape/', thumb: 'thumbs/hell-escape.jpg' },
       { title: 'Car Battle: Idle RPG', genre: 'Auto-battler', desc: 'Build your car from generated parts, equip or sell, and smash enemy waves.', play: 'play/car-battle/', thumb: 'thumbs/car-battle.jpg' },
-      { title: 'Color Block Jam', genre: 'Slide Puzzle · 3D', desc: 'Slide chunky brick blocks out through the matching coloured gates before the timer ends.', play: 'play/color-block-jam/', thumb: 'thumbs/color-block-jam.jpg' },
     ],
   },
   {
