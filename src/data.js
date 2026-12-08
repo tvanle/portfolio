@@ -72,7 +72,7 @@ export const partners = [
       { title: 'Twist Rings', genre: 'Rotate Puzzle', desc: 'Twist interlocking rings to line up colours and clear the board.', play: 'play/twist-rings/', thumb: 'thumbs/twist-rings.jpg' },
       { title: 'Arrow 3D', genre: 'Puzzle · 3D', desc: 'Orbit a voxel shape and slide snake-like arrows off it without getting blocked.', play: 'play/arrow-3d/', thumb: 'thumbs/arrow-3d.jpg' },
       { title: 'Color Pipe', genre: 'Match Puzzle', desc: 'Drag to fill the pipes and route every colour to the right place.', play: 'play/color-pipe/', thumb: 'thumbs/color-pipe.jpg' },
-      { title: 'Mahjong Triple 3D', genre: 'Tile Match · 3D', desc: 'Pick tiles off a 3D mahjong pyramid and match three of a kind before the tray fills up.', play: 'play/mahjong-triple-3d/', thumb: 'thumbs/mahjong-triple-3d.jpg' },
+      { title: 'Mahjong Triple 3D', genre: 'Tile Match · 3D', desc: 'A whole ship built from mahjong tiles — pick tiles off the 3D hull and match three of a kind before the clock runs out.', play: 'play/mahjong-triple-3d/', thumb: 'thumbs/mahjong-triple-3d.jpg' },
       { title: 'Woodber', genre: 'Number Puzzle', desc: 'Find pairs that match or add up to ten and clear the wooden number board.', play: 'play/woodber/', thumb: 'thumbs/woodber.jpg' },
     ],
   },
