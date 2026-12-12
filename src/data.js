@@ -88,7 +88,7 @@ export const partners = [
     blurb: 'Casual & merge-defense games for a global audience.',
     color: '#7c5cff',
     games: [
-      { title: 'Fluffy Backpack', genre: 'Merge · Defense', desc: 'Merge fluffy weapons in your backpack, then fire them at incoming waves.' },
+      { title: 'Fluffy Backpack', genre: 'Merge · Defense', desc: 'Drag and merge weapons into your backpack grid, then hit Battle and watch them auto-fire at waves of knights.', play: 'play/fluffy-backpack/', thumb: 'thumbs/fluffy-backpack.jpg' },
     ],
   },
   {
