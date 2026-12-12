@@ -57,6 +57,8 @@ export const partners = [
       { title: 'Hell Escape', genre: 'Runner · Crowd', desc: 'Lead a soldier crowd across a tilting bridge — steer, balance, survive.', play: 'play/hell-escape/', thumb: 'thumbs/hell-escape.jpg' },
       { title: 'Car Battle: Idle RPG', genre: 'Auto-battler', desc: 'Build your car from generated parts, equip or sell, and smash enemy waves.', play: 'play/car-battle/', thumb: 'thumbs/car-battle.jpg' },
       { title: 'Loop Hole', genre: 'Colour Sort · 3D', desc: 'Tap holes to swallow the coloured balls spinning around the bowl and fill every matching cup.', play: 'play/loop-hole/', thumb: 'thumbs/loop-hole.jpg' },
+      { title: 'Fair Shot', genre: 'Shooting · 3D', desc: 'Tap to throw balls at the funfair target stand and land every hit before your throws run out.', play: 'play/fair-shot/', thumb: 'thumbs/fair-shot.jpg' },
+      { title: 'Voxel Flow 3D', genre: 'Colour Sort · Voxel', desc: 'Send coloured blocks up to paint a giant voxel figure, matching each count before the clock runs out.', play: 'play/voxel-flow-3d/', thumb: 'thumbs/voxel-flow-3d.jpg' },
     ],
   },
   {
@@ -77,6 +79,8 @@ export const partners = [
       { title: 'Color Pipe', genre: 'Match Puzzle', desc: 'Drag to fill the pipes and route every colour to the right place.', play: 'play/color-pipe/', thumb: 'thumbs/color-pipe.jpg' },
       { title: 'Mahjong Triple 3D', genre: 'Tile Match · 3D', desc: 'A whole ship built from mahjong tiles — pick tiles off the 3D hull and match three of a kind before the clock runs out.', play: 'play/mahjong-triple-3d/', thumb: 'thumbs/mahjong-triple-3d.jpg' },
       { title: 'Woodber', genre: 'Number Puzzle', desc: 'Find pairs that match or add up to ten and clear the wooden number board.', play: 'play/woodber/', thumb: 'thumbs/woodber.jpg' },
+      { title: 'Hole Em All', genre: 'Hole · io', desc: 'Swipe a hole across the farm to swallow fruit, grow bigger and fill every quota before time runs out.', play: 'play/hole-em-all/', thumb: 'thumbs/hole-em-all.jpg' },
+      { title: 'Goods Hunt', genre: 'Hole · Collect', desc: 'Steer a hole through a supermarket, swallowing stacks of goods to clear every shopping target.', play: 'play/goods-hunt/', thumb: 'thumbs/goods-hunt.jpg' },
     ],
   },
   {
