@@ -41,8 +41,10 @@ export const partners = [
     games: [
       { title: 'Dice Lords', genre: 'Dice · Roguelite', desc: 'Throw dice into the tray to stack up damage and smash the skeleton boss before your hearts run out.', play: 'play/dice-lords/', thumb: 'thumbs/dice-lords.jpg' },
       { title: 'Sand Jam', genre: 'Colour Puzzle', desc: 'Tap colour cubes to pour sand into a pixel-art portrait — fill every number to reveal the picture.', play: 'play/sand-jam/', thumb: 'thumbs/sand-jam.jpg' },
-      { title: 'Siege Arena', genre: 'Base-building · PvP', desc: 'Drag buildings onto your base grid, then battle a rival trainer over three rounds.', play: 'play/siege-arena/', thumb: 'thumbs/siege-arena.jpg' },
+      { title: 'Siege Arena', genre: 'Base-building · PvP', desc: 'Drag buildings onto your base, merge them to upgrade, then battle a rival trainer over three rounds.', play: 'play/siege-arena/', thumb: 'thumbs/siege-arena.jpg' },
       { title: 'The Almanac', genre: 'Logic Puzzle', desc: 'Draw blocks across a numbered grid — each number tells you how big its block must be.', play: 'play/the-almanac/', thumb: 'thumbs/the-almanac.jpg' },
+      { title: 'Liquid Jam', genre: 'Colour Sort · 3D', desc: 'Open the valves to send coloured liquid through the pipes and fill each tube with its own colour.', play: 'play/liquid-jam/', thumb: 'thumbs/liquid-jam.jpg' },
+      { title: 'Beads Out', genre: 'Colour Sort', desc: 'Tap buckets to pull matching beads off the conveyor track before the timer runs out.', play: 'play/beads-out/', thumb: 'thumbs/beads-out.jpg' },
     ],
   },
   {
@@ -54,6 +56,7 @@ export const partners = [
       { title: 'Ring Fever!', genre: 'Puzzle · three.js', desc: 'Rotate rings and pull pencils to free them before time runs out. Built on the web engine.', play: 'play/ring-fever/', thumb: 'thumbs/ring-fever.jpg' },
       { title: 'Hell Escape', genre: 'Runner · Crowd', desc: 'Lead a soldier crowd across a tilting bridge — steer, balance, survive.', play: 'play/hell-escape/', thumb: 'thumbs/hell-escape.jpg' },
       { title: 'Car Battle: Idle RPG', genre: 'Auto-battler', desc: 'Build your car from generated parts, equip or sell, and smash enemy waves.', play: 'play/car-battle/', thumb: 'thumbs/car-battle.jpg' },
+      { title: 'Loop Hole', genre: 'Colour Sort · 3D', desc: 'Tap holes to swallow the coloured balls spinning around the bowl and fill every matching cup.', play: 'play/loop-hole/', thumb: 'thumbs/loop-hole.jpg' },
     ],
   },
   {
